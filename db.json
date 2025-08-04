@@ -1,0 +1,58 @@
+{
+  "students": [
+    {
+      "name": "maha",
+      "age": 220,
+      "grade": "A",
+      "id": "1"
+    },
+    {
+      "name": "yosef",
+      "age": 12,
+      "grade": "d",
+      "id": "2"
+    },
+    {
+      "name": "sara",
+      "age": 18,
+      "grade": "A",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "yaqoub",
+      "age": 20,
+      "grade": "A"
+    },
+    {
+      "id": "5",
+      "name": "Ahmad",
+      "age": 44,
+      "grade": "C"
+    },
+    {
+      "id": "6",
+      "name": "anwar",
+      "age": 24,
+      "grade": "D"
+    },
+    {
+      "id": "7",
+      "name": "Avdfb",
+      "age": 22,
+      "grade": "A"
+    },
+    {
+      "id": "0549",
+      "name": "jana",
+      "age": 10,
+      "grade": "a"
+    },
+    {
+      "id": "afec",
+      "name": "salman",
+      "age": 40,
+      "grade": "99"
+    }
+  ]
+}
